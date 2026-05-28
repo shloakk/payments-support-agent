@@ -1,0 +1,7 @@
+.env.local
+stripe-ids.json
+node_modules/
+.next/
+.DS_Store
+.claude/
+.seeded_users.json
